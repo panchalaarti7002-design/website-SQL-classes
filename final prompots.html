@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Classes & Be10X - Final Prompts Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0a0e27 0%, #1a1f3a 50%, #2d3561 100%);
+            color: #e0e0e0;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            margin-bottom: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h1 {
+            font-size: 2.5em;
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #a0a0a0;
+            font-size: 1.1em;
+        }
+
+        .prompt-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .prompt-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(79, 172, 254, 0.3);
+            border-color: rgba(79, 172, 254, 0.5);
+        }
+
+        .prompt-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .prompt-number {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: #0a0e27;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-right: 20px;
+        }
+
+        .prompt-title {
+            font-size: 1.5em;
+            color: #4facfe;
+        }
+
+        .prompt-content {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #4facfe;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+            white-space: pre-wrap;
+            color: #e0e0e0;
+            overflow-x: auto;
+        }
+
+        .copy-btn {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: #0a0e27;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: transform 0.2s ease;
+        }
+
+        .copy-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .copy-btn:active {
+            transform: scale(0.95);
+        }
+
+        .use-cases {
+            background: rgba(255, 215, 0, 0.1);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .use-cases h3 {
+            color: #ffd700;
+            margin-bottom: 10px;
+        }
+
+        .use-cases ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .use-cases li {
+            padding: 5px 0;
+            color: #e0e0e0;
+        }
+
+        .use-cases li:before {
+            content: "✔ ";
+            color: #ffd700;
+            font-weight: bold;
+        }
+
+        .bonus-section {
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1) 0%, rgba(255, 140, 0, 0.1) 100%);
+            border: 2px solid rgba(255, 215, 0, 0.5);
+        }
+
+        .bonus-section .prompt-number {
+            background: linear-gradient(135deg, #ffd700 0%, #ff8c00 100%);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            color: #a0a0a0;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .prompt-card {
+                padding: 20px;
+            }
+
+            .prompt-content {
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✅ FINAL – SQL Classes & Be10X</h1>
+            <p class="subtitle">Complete AI Prompts Pack</p>
+            <p style="margin-top: 10px; color: #888;">Direct Copy-Paste Ready Prompts for Website, AI Images, Banners, LinkedIn & Marketing</p>
+        </header>
+
+        <!-- Prompt 1 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">1</div>
+                <h2 class="prompt-title">SQL Classes – Full Course Syllabus</h2>
+            </div>
+            <div class="prompt-content">Create a professional, job-oriented SQL Classes syllabus for beginners to advanced learners in India.
+Include:
+
+* Introduction to Databases & DBMS
+* RDBMS Concepts (MySQL, PostgreSQL)
+* SQL Basics (SELECT, WHERE, ORDER BY)
+* Constraints & Keys (Primary, Foreign, Unique)
+* Joins (INNER, LEFT, RIGHT, FULL)
+* Subqueries & Nested Queries
+* Aggregate Functions (COUNT, SUM, AVG)
+* GROUP BY & HAVING
+* Views, Indexes, Stored Procedures
+* Transactions & ACID Properties
+* SQL for Data Analytics
+* SQL with Excel & Power BI
+* Real-world Business Case Studies
+* Interview Questions & Live Projects
+* Certification & Career Guidance
+
+Tone: Simple, professional, beginner-friendly, India-focused</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Course Syllabus Page</li>
+                    <li>Training Program Description</li>
+                    <li>Curriculum Documentation</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 2 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">2</div>
+                <h2 class="prompt-title">SQL Coding / Practice Image</h2>
+            </div>
+            <div class="prompt-content">Generate a high-quality SQL coding practice image showing:
+
+* Laptop screen with SQL queries (SELECT, JOIN, GROUP BY)
+* Dark mode code editor
+* Database icons and analytics charts
+* Professional Indian student learning SQL
+* Clean, modern tech workspace
+
+Style: Futuristic, professional, tech education
+Lighting: Soft neon
+Resolution: 4K, ultra-detailed</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>AI Image Generation (Midjourney, DALL-E, Stable Diffusion)</li>
+                    <li>Course Banner Images</li>
+                    <li>Social Media Posts</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 3 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">3</div>
+                <h2 class="prompt-title">Website Hero Banner – SQL + Be10X</h2>
+            </div>
+            <div class="prompt-content">Design a premium hero banner for a SQL & Data Analytics training website inspired by Be10X.
+Include:
+
+* Headline: "Master SQL & Data Analytics with AI-Powered Learning"
+* Subtext: "Industry-ready skills | Live projects | Career support"
+* CTA buttons: "Enroll Now" and "Free Demo"
+* Background: Dark gradient with database, AI, and analytics visuals
+
+Style: Clean, modern, Be10X-inspired, premium</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Website Hero Section</li>
+                    <li>Landing Page Design</li>
+                    <li>Marketing Banners</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 4 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">4</div>
+                <h2 class="prompt-title">Top 10 SQL Learning Platforms Section</h2>
+            </div>
+            <div class="prompt-content">Create a modern, card-based section titled "Top 10 SQL Learning Platforms".
+Include logo placeholders, short descriptions, and tags (Beginner | Practice-based | Certification):
+
+1. W3Schools
+2. SQLZoo
+3. LeetCode (SQL)
+4. HackerRank
+5. Mode Analytics SQL Tutorial
+6. Khan Academy
+7. DataCamp
+8. Coursera
+9. Udemy
+10. Be10X (AI-powered analytics learning)
+
+Design: Glassmorphism cards, hover effects</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Website Comparison Section</li>
+                    <li>Resource Page</li>
+                    <li>Blog Content</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 5 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">5</div>
+                <h2 class="prompt-title">Top SQL & Data Analytics Training Institutes (India)</h2>
+            </div>
+            <div class="prompt-content">List top SQL & Data Analytics training institutes in India in a professional layout.
+Include:
+
+* Be10X (AI + Analytics Focus)
+* UpGrad
+* Simplilearn
+* Great Learning
+* AnalytixLabs
+* ExcelR
+* Jigsaw Academy
+* Imarticus Learning
+
+Add: Mode (Online/Offline), Placement Support, Certification</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Institute Comparison Page</li>
+                    <li>Market Research Content</li>
+                    <li>Student Guide</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 6 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">6</div>
+                <h2 class="prompt-title">Top SQL / Data Analytics Trainer Spotlight</h2>
+            </div>
+            <div class="prompt-content">Create a Top Trainer Spotlight section for a SQL & Data Analytics course.
+Include:
+
+* 10+ years industry experience
+* Expertise in SQL, Power BI, Excel, AI tools
+* Real corporate & business case studies
+* Mentorship, interview prep & career guidance
+* Be10X-style AI productivity workflows
+
+Layout: Trainer photo, bio, achievements, student success stats</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Trainer Profile Page</li>
+                    <li>About Section</li>
+                    <li>Course Introduction</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 7 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">7</div>
+                <h2 class="prompt-title">Be10X Main Highlight Section</h2>
+            </div>
+            <div class="prompt-content">Add a premium highlighted section titled "Why Learn SQL with Be10X?"
+Include:
+
+* AI-powered learning approach
+* SQL + Generative AI tools
+* Faster learning with smart workflows
+* Productivity hacks for analysts
+* Industry-recognized certification
+* Career & freelancing opportunities
+
+Style: Bold, futuristic, premium dark theme</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Value Proposition Section</li>
+                    <li>Unique Selling Points</li>
+                    <li>Marketing Content</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 8 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">8</div>
+                <h2 class="prompt-title">Clickable Tools & Logos Section</h2>
+            </div>
+            <div class="prompt-content">Create a clickable logos section with smooth hover animations.
+Include:
+
+* Be10X
+* MySQL
+* PostgreSQL
+* Power BI
+* Excel
+* Google Analytics
+
+Design: Dark background, glow hover effect, modern UI</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Tools & Technologies Section</li>
+                    <li>Partners/Integrations Page</li>
+                    <li>Skills Showcase</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 9 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">9</div>
+                <h2 class="prompt-title">LinkedIn Announcement Post – SQL + Be10X</h2>
+            </div>
+            <div class="prompt-content">Write a professional LinkedIn post announcing:
+"SQL Classes powered by Be10X"
+Include:
+
+* High-demand SQL & Data Analytics skills
+* AI + SQL advantage
+* Career growth & job opportunities
+* Call to action (Enroll / Free Demo)
+
+Tone: Professional, motivational, India-focused</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>LinkedIn Posts</li>
+                    <li>Social Media Marketing</li>
+                    <li>Course Announcements</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Prompt 10 -->
+        <div class="prompt-card">
+            <div class="prompt-header">
+                <div class="prompt-number">10</div>
+                <h2 class="prompt-title">Complete Website Creation Prompt</h2>
+            </div>
+            <div class="prompt-content">Design a complete SQL Classes & Data Analytics website inspired by Be10X.
+Pages:
+
+* Home
+* Syllabus
+* Platforms
+* Trainers
+* Projects
+* Certifications
+* Contact & Enroll
+
+Tech Stack:
+* HTML, CSS, JavaScript
+* Modern cards, gradients, glassmorphism
+* Responsive & mobile-friendly
+* Dark professional theme</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Full Website Development</li>
+                    <li>AI Website Builder Instructions</li>
+                    <li>Project Specification</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bonus Section -->
+        <div class="prompt-card bonus-section">
+            <div class="prompt-header">
+                <div class="prompt-number">⭐</div>
+                <h2 class="prompt-title">BONUS – Color Theme Prompt (Be10X Style)</h2>
+            </div>
+            <div class="prompt-content">Use a Be10X-inspired color palette:
+
+* Dark Blue / Navy background
+* Indigo & Cyan gradients
+* Yellow accent highlights
+* Glassmorphism cards with blur</div>
+            <button class="copy-btn" onclick="copyPrompt(this)">📋 Copy Prompt</button>
+            <div class="use-cases">
+                <h3>Use Cases:</h3>
+                <ul>
+                    <li>Design System</li>
+                    <li>Brand Guidelines</li>
+                    <li>UI/UX Design</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p><strong>Status:</strong> ✅ Complete & Ready to Use</p>
+            <p style="margin-top: 10px;">Use these prompts for: Website creation | AI image generation | Course marketing | LinkedIn & social media | Portfolio & GitHub Pages</p>
+        </footer>
+    </div>
+
+    <script>
+        function copyPrompt(button) {
+            const promptCard = button.closest('.prompt-card');
+            const promptContent = promptCard.querySelector('.prompt-content');
+            const text = promptContent.textContent;
+            
+            navigator.clipboard.writeText(text).then(() => {
+                const originalText = button.textContent;
+                button.textContent = '✅ Copied!';
+                button.style.background = 'linear-gradient(135deg, #4caf50 0%, #45a049 100%)';
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.style.background = 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)';
+                }, 2000);
+            }).catch(err => {
+                alert('Failed to copy. Please select and copy manually.');
+            });
+        }
+    </script>
+</body>
+</html>
